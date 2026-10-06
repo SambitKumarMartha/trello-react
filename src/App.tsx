@@ -18,4 +18,3 @@ function App() {
 }
 export default App;
 
-https://github.com/SambitKumarMartha/trello-react.git

@@ -20,12 +20,12 @@ export function Authcred() {
         }}
       >
         <div style={{ display: "flex", gap: "10px" }}>
-          <button>greate engineer</button>
-          <button>greate business man</button>
+          <span>greate engineer</span>
+          <span>greate business man</span>
         </div>
         <div style={{ display: "flex", gap: "10px" }}>
-          <button>greate Brother</button>
-          <button>greate Parent Figure</button>
+          <span>greate Brother</span>
+          <span>greate Parent Figure</span>
         </div>
       </div>
     </div>

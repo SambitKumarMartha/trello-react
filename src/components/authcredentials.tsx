@@ -1,33 +1,34 @@
+import { Center } from "./child";
+import { Input } from "./input";
+
 export function Authcred() {
   return (
     <div
       style={{
-        backgroundColor: "black",
         minHeight: "100vh",
-        color: "white",
         display: "flex",
         alignItems: "center",
-        justifyContent: "center",
+        backgroundColor: "black",
       }}
     >
-      <div
-        style={{
-          padding: 10,
-          backgroundColor: "beige",
-          display: "flex",
-          flexDirection: "column",
-          gap: "10px",
-        }}
-      >
-        <div style={{ display: "flex", gap: "10px" }}>
-          <span>greate engineer</span>
-          <span>greate business man</span>
-        </div>
-        <div style={{ display: "flex", gap: "10px" }}>
-          <span>greate Brother</span>
-          <span>greate Parent Figure</span>
-        </div>
+      <div style={{ width: "100%" }}>
+        <Center>
+          <div style={{ fontSize: 30, color: "white",marginBottom:"20px" }}>Log in to Trello</div>
+        </Center>
+
+        <Center>
+          <div style={{ color: "grey" }}>Connect to Trello with:</div>
+        </Center>
+
+        <Center>
+          <Input type="text" placeholder="Enter your Email address" />
+        </Center>
+
+        <Center>
+          <Input type="text" placeholder="Enter a Unique Password" />
+        </Center>
       </div>
     </div>
   );
+
 }

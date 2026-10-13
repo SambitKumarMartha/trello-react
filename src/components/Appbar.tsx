@@ -9,7 +9,7 @@ export function Appbar() {
           justifyContent:"space-between"
         }}
       >
-        <div style={{paddingLeft:"15px"}}>Trello</div>
+        <div style={{padding:"15px",}}>Trello</div>
       </div>
     );
 }

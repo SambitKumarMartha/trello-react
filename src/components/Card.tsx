@@ -5,7 +5,7 @@ export function Card({ title, description, isDragging }) {
       type: "Card",
       item: { title, description },
       collect: (monitor) => ({
-        opacity:monitor.isDragging()?0.5:1
+        opacity:monitor.isDragging()?0.7:1
       })
       
     })
@@ -21,8 +21,7 @@ export function Card({ title, description, isDragging }) {
           padding: "10px",
           margin: "10px",
           cursor: "pointer",
-        }}
-      >
+        }}>
         <div style={{ padding: "10px" }}>{title}</div>
         <div
           style={{ height: "2px", backgroundColor: "black", width: "100" }}

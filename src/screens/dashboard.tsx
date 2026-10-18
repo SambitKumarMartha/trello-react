@@ -33,7 +33,9 @@ export function Dashboard() {
               description={"now website from node js to bun "}
             />
           </div>
-          <div style={{ flex: 1, minHeight: "80vh" }}></div>
+          <div style={{ flex: 1, minHeight: "80vh" }}>
+            <Card>Card hbfbfbbdfbgjijdnfnf</Card>
+          </div>
         </div>
       </div>
     );

@@ -23,9 +23,7 @@ export function Card({ title, description, isDragging }) {
           cursor: "pointer",
         }}>
         <div style={{ padding: "10px" }}>{title}</div>
-        <div
-          style={{ height: "2px", backgroundColor: "black", width: "100" }}
-        ></div>
+        <div style={{ height: "2px", backgroundColor: "black", width: "100" }}></div>
         <div style={{ padding: "10px" }}>{description}</div>
       </div>
     );

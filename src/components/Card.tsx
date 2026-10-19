@@ -1,11 +1,11 @@
 import { useDrag } from "react-dnd";
-export function Card({ title, description, isDragging }) {
+export function Card({ title, description, id }) {
   const [{ opacity }, dragRef] = useDrag(
     () => ({
-      type: "Card",
-      item: { title, description },
+      type: "card",
+      item: { title, description,id},
       collect: (monitor) => ({
-        opacity:monitor.isDragging()?0.7:1
+        opacity:monitor.isDragging()?0.5:1
       })
       
     })
@@ -23,7 +23,7 @@ export function Card({ title, description, isDragging }) {
           cursor: "pointer",
         }}>
         <div style={{ padding: "10px" }}>{title}</div>
-        <div style={{ height: "2px", backgroundColor: "black", width: "100" }}></div>
+        <div style={{ height: "2px", backgroundColor: "black", width: "100%" }}></div>
         <div style={{ padding: "10px" }}>{description}</div>
       </div>
     );

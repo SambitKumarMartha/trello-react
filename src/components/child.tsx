@@ -1,5 +1,5 @@
 export function Center(props) {
-    return <div style={{ display: "flex", justifyContent: "center" ,borderColor:"lightgray", minWidth:"200px"}}>
+    return <div style={{ display: "flex", justifyContent: "center" ,borderColor:"lightgray"}}>
         {props.children}
     </div>
     
